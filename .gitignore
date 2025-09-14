@@ -1,0 +1,92 @@
+# Data files (too large for git)
+data/raw/
+data/interim/
+*.vcf
+*.vcf.gz
+*.bed
+*.bim
+*.fam
+*.ped
+*.map
+*.geno
+*.snp
+*.ind
+*.eigenstratgeno
+*.eigenstratsnp
+*.eigenstratsample
+
+# Results and outputs (exclude large files but allow important visualizations and reports)
+results/*/admixture_input.*
+results/*/*.P
+results/*/*.Q
+results/*/merged_*
+results/*/qc_*
+results/*/normalized_*
+logs/
+*.log
+*.out
+*.err
+
+# Allow important result files
+!results/pca/*.png
+!results/pca/*.csv
+!results/pca/*.json
+!results/report/*.html
+!results/report/*.pdf
+!results/report/*.json
+!results/admixture/*.png
+!results/admixture/*.csv
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rout
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Conda/environment
+.conda/
+conda-meta/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup files
+*.bak
+*.backup
+
+# Compressed files
+*.tar.gz
+*.zip
+*.rar
+
+# Reference files (may be large)
+refs/fasta/*.fa
+refs/fasta/*.fasta
+refs/chain/*.chain
+

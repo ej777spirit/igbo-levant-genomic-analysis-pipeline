@@ -1,0 +1,6 @@
+sets:
+  - name: O9_base
+    groups: [Mbuti, Ust_Ishim, Han, Papuan, Onge, Kostenki14, WHG, EHG, Anatolia_N]
+  - name: O9_alt
+    groups: [Mbuti, Yoruba, Han, Dai, Karitiana, Papuan, Natufian, CHG, EHG]
+

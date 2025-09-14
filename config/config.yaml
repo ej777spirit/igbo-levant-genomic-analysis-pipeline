@@ -1,0 +1,47 @@
+project:
+  name: igbo_levant_v1
+  seed: 42
+  threads: 16
+
+refs:
+  build_target: GRCh38
+  prune: { window_kb: 200, step: 50, r2: 0.2 }
+  maf: 0.01
+  mind: 0.02
+  geno: 0.02
+  hwe: 1e-6
+  sexcheck: true
+
+pca:
+  n_components: 10
+  projection: { use_projection: true, project_ancients_on_modern: true }
+
+admixture:
+  k_min: 2
+  k_max: 10
+  cv: true
+  cv_folds: 10
+  rng_reps: 5
+
+fstats:
+  f3_pairs:
+    - [TARGET_IGBO, LEVANT_PALESTINIAN, AFR_OUTGROUP_MBUTI]
+  f4_pairs:
+    - [LEVANT_DRUZE, LEVANT_PALESTINIAN, TARGET_IGBO, AFR_BASE_YORUBA]
+
+qpadm:
+  targets: [TARGET_IGBO]
+  sources:
+    - [AFR_BASE_YORUBA, AFR_BASE_ESAN, LEVANT_BA]
+  outgroups:
+    - [Mbuti, Ust_Ishim, Han, Papuan, Onge, Kostenki14, WHG, EHG, Anatolia_N]
+    - [Mbuti, Yoruba, Han, Dai, Karitiana, Papuan, Natufian, CHG, EHG]
+
+haplogroups: { y_call: true, mito_call: true }
+
+report:
+  title: "Igbo–Levant ancestry analysis v1.0"
+  author: "AI Agent"
+  include_methods: true
+  include_limitations: true
+

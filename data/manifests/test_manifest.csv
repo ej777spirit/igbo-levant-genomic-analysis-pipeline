@@ -1,0 +1,5 @@
+id,group,label,era,access,build,format,path,license,notes
+1kgp_yri_chr22,YRI,AFR_WA,modern,public,GRCh38,VCF,/home/ubuntu/test_data/1kgp_yri_chr22.vcf.gz,IGSR,1000 Genomes YRI chromosome 22
+1kgp_ceu_chr22,CEU,EUR,modern,public,GRCh38,VCF,/home/ubuntu/test_data/1kgp_ceu_chr22.vcf.gz,IGSR,1000 Genomes CEU chromosome 22
+1kgp_chb_chr22,CHB,EAS,modern,public,GRCh38,VCF,/home/ubuntu/test_data/1kgp_chb_chr22.vcf.gz,IGSR,1000 Genomes CHB chromosome 22
+
